@@ -1,0 +1,22 @@
+# IDE
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Maven build output (also in backend/.gitignore)
+backend/target/
+
+# User-uploaded files — runtime data, not source code
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Secrets — never commit real credentials
+# application.properties is safe to commit because it uses ${ENV_VAR:default} syntax
+# but add any local override files here if you create them:
+application-local.properties

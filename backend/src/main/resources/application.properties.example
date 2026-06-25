@@ -1,0 +1,23 @@
+# Copy this file to application.properties and fill in your values.
+# The app uses environment variables with fallback defaults:
+#   ${ENV_VAR_NAME:default_value}
+# Set real values via environment variables in production, or edit the defaults for local dev.
+
+# Database
+spring.datasource.url=jdbc:postgresql://localhost:5432/focuslog
+spring.datasource.username=postgres
+spring.datasource.password=YOUR_DB_PASSWORD_HERE
+
+# JPA
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=false
+
+# File uploads
+spring.servlet.multipart.max-file-size=25MB
+spring.servlet.multipart.max-request-size=25MB
+app.uploads-dir=uploads
+
+# JWT — generate a strong secret with: openssl rand -hex 32
+# Must be at least 32 characters
+app.jwt.secret=YOUR_JWT_SECRET_MIN_32_CHARS_HERE
+app.jwt.expiration-ms=86400000
